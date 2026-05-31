@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Pickrion Studio - Профессиональная фотостудия</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-brand">
+                <h1>La Pickrion Studio</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Главная</a></li>
+                <li><a href="portfolio.html" class="nav-link">Портфолио</a></li>
+                <li><a href="booking.html" class="nav-link">Бронирование</a></li>
+                <li><a href="#contact" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Поймайте свой идеальный момент</h1>
+            <p class="hero-subtitle">Профессиональная фотостудия с современным оборудованием и опытными фотографами</p>
+            <button class="cta-button" onclick="location.href='booking.html'">
+                Забронировать сессию
+            </button>
+        </div>
+        <div class="hero-scroll">
+            <span>Листайте вниз</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <section class="about section">
+        <div class="container">
+            <h2 class="section-title">О нашей студии</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Профессиональное оборудование</h3>
+                    <p>Современные фотоаппараты, объективы и студийное освещение для идеальных снимков</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Креативные зоны</h3>
+                    <p>Несколько тематических зон с разным освещением и интерьерами для разнообразных фотосессий</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Опытные фотографы</h3>
+                    <p>Работаем с лучшими специалистами, которые помогут раскрыть вашу индивидуальность</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services section">
+        <div class="container">
+            <h2 class="section-title">Наши услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Портретная съемка</h3>
+                        <p>Индивидуальные и семейные портреты в студии или на выезде</p>
+                        <ul>
+                            <li>Профессиональный макияж</li>
+                            <li>Подбор образов</li>
+                            <li>Ретушь фотографий</li>
+                        </ul>
+                        <div class="service-price">от 3 000 сом/час</div>
+                        <button class="service-btn" onclick="location.href='booking.html'">Забронировать</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Свадебная съемка</h3>
+                        <p>Запечатлите самые важные моменты вашего торжества</p>
+                        <ul>
+                            <li>Полный день съемки</li>
+                            <li>Love-story до свадьбы</li>
+                            <li>Фотокнига в подарок</li>
+                        </ul>
+                        <div class="service-price">от 15 000 сом</div>
+                        <button class="service-btn" onclick="location.href='booking.html'">Забронировать</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Коммерческая съемка</h3>
+                        <p>Профессиональные фото для бизнеса, каталогов и рекламы</p>
+                        <ul>
+                            <li>Предметная съемка</li>
+                            <li>Фото для соцсетей</li>
+                            <li>Корпоративные портреты</li>
+                        </ul>
+                        <div class="service-price">от 8 000 сом/час</div>
+                        <button class="service-btn" onclick="location.href='booking.html'">Забронировать</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Готовы создать что-то особенное?</h2>
+                <p>Забронируйте фотосессию прямо сейчас и получите скидку 10% на первую съемку</p>
+                <button class="cta-button secondary" onclick="location.href='booking.html'">
+                    Начать бронирование
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Адрес</h3>
+                            <p>ул. Киевская , 15А <br>Бишкек, Кыргызстан</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Телефон</h3>
+                            <p>+996 558 872 007</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>dimagayy669@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Часы работы</h3>
+                            <p>Пн-Пт: 9:00 - 22:00<br>Сб-Вс: 10:00 - 20:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2924.748206025897!2d74.583426276583!3d42.87557107115015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x389ec83e8cfa7c0d%3A0x5f625ce684b381a8!2z0YPQuy4g0JrQuNC10LLRgdC60LDRjywgMTUsINCR0LjRiNC60LXQutGC0L7RgCwg0KDQvtGB0YHQuNGP!5e0!3m2!1sru!2s!4v1690000000000!5m2!1sru!2s"
+                        width="100%" 
+                        height="400" 
+                        style="border:0; border-radius: 8px;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <small>ул. Киевская, 15А, Бишкек</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>La Pickrion Studio</h3>
+                    <p>Профессиональная фотостудия в центре города с современным оборудованием и опытной командой фотографов.</p>
+                    <div class="social-links">
+                        <a href="...."><i class="fab fa-instagram"></i></a>
+                        <a href="...."><i class="fab fa-vk"></i></a>
+                        <a href="...."><i class="fab fa-telegram"></i></a>
+                        <a href="...."><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

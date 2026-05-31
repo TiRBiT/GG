@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронирование - La Pickrion Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-brand">
+                <h1>La Pickrion Studio</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="portfolio.html" class="nav-link">Портфолио</a></li>
+                <li><a href="booking.html" class="nav-link active">Бронирование</a></li>
+                <li><a href="index.html#contact" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="booking-hero">
+        <div class="container">
+            <h1>Онлайн-бронирование</h1>
+            <p>Выберите дату, время и тип съемки</p>
+        </div>
+    </section>
+
+    <section class="booking-form-section section">
+        <div class="container">
+            <div class="booking-wizard">
+                <div class="wizard-progress">
+                    <div class="progress-step active" data-step="1">
+                        <span>1</span>
+                        <p>Выбор услуги</p>
+                    </div>
+                    <div class="progress-step" data-step="2">
+                        <span>2</span>
+                        <p>Дата и время</p>
+                    </div>
+                    <div class="progress-step" data-step="3">
+                        <span>3</span>
+                        <p>Ваши данные</p>
+                    </div>
+                    <div class="progress-step" data-step="4">
+                        <span>4</span>
+                        <p>Подтверждение</p>
+                    </div>
+                </div>
+
+                <form id="booking-form" class="booking-form">
+                    <div class="form-step active" data-step="1">
+                        <h3>Выберите тип съемки</h3>
+                        <div class="service-options">
+                            <div class="service-option">
+                                <input type="radio" name="service" id="portrait" value="portrait" data-price="3000" required>
+                                <label for="portrait">
+                                    <h4>Портретная съемка</h4>
+                                    <p>Индивидуальные и семейные портреты в студии</p>
+                                    <span class="price">3 000 сом/час</span>
+                                </label>
+                            </div>
+                            <div class="service-option">
+                                <input type="radio" name="service" id="wedding" value="wedding" data-price="15000" required>
+                                <label for="wedding">
+                                    <h4>Свадебная съемка</h4>
+                                    <p>Полный день съемки с профессиональным фотографом</p>
+                                    <span class="price">15 000 сом</span>
+                                </label>
+                            </div>
+                            <div class="service-option">
+                                <input type="radio" name="service" id="commercial" value="commercial" data-price="8000" required>
+                                <label for="commercial">
+                                    <h4>Коммерческая съемка</h4>
+                                    <p>Для бизнеса, каталогов и рекламных материалов</p>
+                                    <span class="price">8 000 сом/час</span>
+                                </label>
+                            </div>
+                            <div class="service-option">
+                                <input type="radio" name="service" id="family" value="family" data-price="5000" required>
+                                <label for="family">
+                                    <h4>Семейная фотосессия</h4>
+                                    <p>Теплые семейные фотографии в уютной атмосфере</p>
+                                    <span class="price">5 000 сом</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="step-buttons">
+                            <button type="button" class="btn next-step">Далее</button>
+                        </div>
+                    </div>
+                    <div class="form-step" data-step="2">
+                        <h3>Выберите дату и время</h3>
+                        <div class="datetime-selection">
+                            <div class="calendar-container">
+                                <div class="calendar-header">
+                                    <button type="button" class="calendar-nav prev-month">
+                                        <i class="fas fa-chevron-left"></i>
+                                    </button>
+                                    <h4 id="current-month">Ноябрь 2025</h4>
+                                    <button type="button" class="calendar-nav next-month">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                                <div class="calendar-grid" id="calendar">
+                                </div>
+                            </div>
+                            <div class="time-selection">
+                                <h4>Выберите время</h4>
+                                <div class="time-slots" id="time-slots">
+                                </div>
+                                <div class="selected-time" id="selected-time">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-buttons">
+                            <button type="button" class="btn prev-step">Назад</button>
+                            <button type="button" class="btn next-step">Далее</button>
+                        </div>
+                    </div>
+                    <div class="form-step" data-step="3">
+                        <h3>Ваши данные</h3>
+                        <div class="personal-info">
+                            <div class="form-group">
+                                <label for="name">ФИО *</label>
+                                <input type="text" id="name" name="name" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Телефон *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Дополнительная информация</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Расскажите о ваших пожеланиях к съемке..."></textarea>
+                            </div>
+                        </div>
+                        <div class="step-buttons">
+                            <button type="button" class="btn prev-step">Назад</button>
+                            <button type="button" class="btn next-step">Далее</button>
+                        </div>
+                    </div>
+                    <div class="form-step" data-step="4">
+                        <h3>Подтверждение бронирования</h3>
+                        <div class="confirmation-details">
+                            <div class="confirmation-item">
+                                <strong>Услуга:</strong>
+                                <span id="confirm-service">-</span>
+                            </div>
+                            <div class="confirmation-item">
+                                <strong>Дата:</strong>
+                                <span id="confirm-date">-</span>
+                            </div>
+                            <div class="confirmation-item">
+                                <strong>Время:</strong>
+                                <span id="confirm-time">-</span>
+                            </div>
+                            <div class="confirmation-item">
+                                <strong>Имя:</strong>
+                                <span id="confirm-name">-</span>
+                            </div>
+                            <div class="confirmation-item">
+                                <strong>Email:</strong>
+                                <span id="confirm-email">-</span>
+                            </div>
+                            <div class="confirmation-item">
+                                <strong>Телефон:</strong>
+                                <span id="confirm-phone">-</span>
+                            </div>
+                            <div class="confirmation-item total">
+                                <strong>Стоимость:</strong>
+                                <span id="confirm-price">-</span>
+                            </div>
+                        </div>
+                        <div class="step-buttons">
+                            <button type="button" class="btn prev-step">Назад</button>
+                            <button type="submit" class="btn submit-booking">Забронировать</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>La Pickrion Studio</h3>
+                    <p>Профессиональная фотостудия в центре города с современным оборудованием и опытной командой фотографов.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+</html>
